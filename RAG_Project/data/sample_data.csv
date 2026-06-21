@@ -1,0 +1,16 @@
+Employee_ID,Name,Department,Role,Salary,Experience_Years,Performance_Rating,City
+E001,Rahul Sharma,Engineering,Software Engineer,85000,3,4.2,Mumbai
+E002,Priya Patel,Marketing,Marketing Manager,92000,5,4.5,Delhi
+E003,Amit Kumar,Engineering,Senior Developer,110000,7,4.8,Bangalore
+E004,Sneha Reddy,HR,HR Specialist,65000,2,3.9,Hyderabad
+E005,Vikram Singh,Engineering,Data Scientist,95000,4,4.3,Pune
+E006,Ananya Gupta,Finance,Financial Analyst,78000,3,4.1,Mumbai
+E007,Rajesh Iyer,Engineering,DevOps Engineer,88000,4,4.0,Chennai
+E008,Meera Nair,Marketing,Content Strategist,72000,3,3.8,Bangalore
+E009,Arjun Das,Engineering,ML Engineer,105000,5,4.6,Delhi
+E010,Kavita Joshi,HR,HR Manager,98000,8,4.7,Mumbai
+E011,Suresh Menon,Finance,Senior Accountant,82000,6,4.2,Chennai
+E012,Deepa Shah,Engineering,Frontend Developer,80000,3,4.0,Pune
+E013,Rohan Verma,Marketing,Digital Marketing Lead,88000,5,4.4,Delhi
+E014,Lakshmi Rao,Engineering,Backend Developer,90000,4,4.3,Hyderabad
+E015,Nikhil Agarwal,Finance,Finance Manager,115000,9,4.9,Mumbai

@@ -1,0 +1,26 @@
+# RAG Project Dependencies
+# ========================
+
+# Streamlit - Web UI Framework
+streamlit==1.45.1
+
+# Document Parsing
+PyPDF2==3.0.1
+python-docx==1.1.2
+pandas==2.2.3
+openpyxl==3.1.5
+
+# Text Processing & Chunking
+langchain-text-splitters==0.3.8
+
+# Embeddings
+sentence-transformers==4.1.0
+
+# Vector Database
+chromadb==1.0.7
+
+# LLM Integration
+groq==0.15.0
+
+# Environment Variables
+python-dotenv==1.1.0
